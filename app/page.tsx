@@ -20,7 +20,7 @@ const Page = () => {
   return (
     <div className="grid min-h-screen place-items-center bg-blue-100 p-4">
       <div className="w-full max-w-xl p-10 border-2 border-[#0C6291] rounded-3xl space-y-4 font-mono bg-[#FBFEF9]">
-        <h1 className="text-5xl font-bold text-center text-[#000004]">My Tip Calculator</h1>
+        <h1 className="text-5xl font-bold text-center text-[#000004]">Tip Calculator</h1>
       
         <div>
           <p className="text-[#000004] font-bold">Bill Amount</p>
@@ -29,15 +29,15 @@ const Page = () => {
 
         <div>
           <p className="text-[#000004] font-bold">Tip Percentage</p>
-          <button onClick={() => setTip(5)} className="bg-[#0C6291] rounded-md p-2 m-1 text-white">5%</button>
+          <button onClick={() => setTip(5)} className="bg-[#0C6291] hover:bg-[#084363] transition-colors rounded-md p-2 m-1 text-lg text-white">5%</button>
         </div>
 
         <button 
           onClick={handleCalculate} className="w-full h-12 bg-[#A63446] text-white font-bold text-xl p-2 rounded hover:bg-[#7E1946] transition-colors">Calculate</button>
 
         <div className="mt-5 border-t pt-4 text-[#000004]">
-          <p>Tip / person : <b>{totalTip}</b></p>
-          <p>Total / person : <b>{totalBill}</b></p>
+          <p>Tip Total : <b>{totalTip}</b></p>
+          <p>Bill Total : <b>{totalBill}</b></p>
         </div>
 
       </div>
